@@ -12,7 +12,6 @@ book:
   author: "Fathiyya Arini Harahap"
   date: today
   description: "Deskripsi singkat tentang buku"
-  cover-image: images/Cover.png
   repo-url: https://github.com/fathiyyaarini66-rgb/MR.B
   repo-actions: [edit, issue]
   sidebar:
@@ -60,9 +59,7 @@ format:
     include-in-header: assets/preamble.tex
     number-sections: true
     toc: true
-  epub:
-    cover-image: images/Cover.png
-
+  epub: default
 execute:
   freeze: auto
   echo: true
