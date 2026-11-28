@@ -1,4 +1,4 @@
-﻿---
+---
 title: "Introduction to Statistics"              # Judul utama dokumen
 subtitle: "Practicum 9: Sampling Distribution dan Estimasi"            # Subjudul sesi
 author: "Fathiyya Arini Harahap"         # Penulis
@@ -24,7 +24,7 @@ css: "style.css"                              # Styling tambahan
 <div style="text-align:center;">
 
 <img class="zoom-img"
-     src="Fathiyya.JPEG"
+     src="../images/author/Fathiyya.png"
      style="width:250px;height:250px;border-radius:50%;
             border:2px solid #2c3e50;
             display:block;margin:auto;" />
