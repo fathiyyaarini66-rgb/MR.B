@@ -8,8 +8,8 @@ project:
     - assets/epub-reader.js
 
 book:
-  title: "Quarto Template"
-  author: "Bakti Siregar, M.Sc."
+  title: "Sains Data 2026"
+  author: "Fathiyya"
   date: today
   description: "Deskripsi singkat tentang buku"
   cover-image: images/Cover.png

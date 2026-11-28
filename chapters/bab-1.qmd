@@ -1,4 +1,4 @@
----
+﻿---
 title: "Introduction to Statistics"              # Judul utama dokumen
 subtitle: "Practicum 9: Sampling Distribution dan Estimasi"            # Subjudul sesi
 author: "Fathiyya Arini Harahap"         # Penulis
